@@ -22,11 +22,11 @@
   </header>
 
   <main>
-    <section id="top" class="relative overflow-hidden bg-[#1d2a40] text-white desk:min-h-[960px]">
+    <section id="top" class="relative overflow-hidden bg-[#1d2a40] text-white desk:min-h-[max(960px,56vw)]">
       <img data-hero-image src="./images/hero.jpg" alt="A two-storey white villa at blue hour, its rooms lit warm behind full-height glass, with a long pool in front" width="2200" height="1440" fetchpriority="high" class="absolute inset-0 size-full object-cover object-bottom">
       <div class="absolute inset-x-0 top-0 h-[55%] bg-linear-to-b from-black/42 to-transparent"></div>
-      <div class="relative flex flex-wrap items-start justify-between gap-[27px] pt-[114px] pb-[330px] desk:pb-0 px-[clamp(20px,3.5vw,50px)]">
-        <h1 data-intro class="text-[clamp(48px,8.35vw,120px)] leading-[1.06] font-light tracking-[-0.02em]">Homes Shaped<br>by Light.</h1>
+      <div class="relative flex flex-wrap items-start justify-between gap-[27px] pt-[114px] pb-[330px] max-desk:landscape:pb-40 desk:pb-0 px-[clamp(20px,3.5vw,50px)]">
+        <h1 data-intro class="text-[clamp(40px,8.35vw,120px)] leading-[1.06] font-light tracking-[-0.02em]">Homes Shaped<br>by Light.</h1>
         <p data-intro class="mt-[22px] max-w-[330px] leading-[1.67] tracking-[0.3px] text-pretty">Villas, apartments and townhouses across Qatar, to buy or to rent. Each one visited before it is listed.</p>
       </div>
       <form data-search data-intro class="relative mx-5 mb-5 grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] items-end gap-x-[27px] gap-y-5 bg-white p-[25px] text-ink desk:absolute desk:inset-x-[clamp(20px,3.5vw,50px)] desk:bottom-[50px] desk:m-0">
@@ -46,27 +46,29 @@
       </form>
     </section>
 
-    <section class="bg-black py-[150px] text-white px-[clamp(20px,3.5vw,50px)]">
-      <p data-manifesto class="ml-[clamp(0px,16.6%,240px)] max-w-[1080px] text-[clamp(32px,4.5vw,65px)] leading-[1.25] font-light tracking-[-0.5px] text-pretty"><span data-word>A floor plan tells you </span><span data-word>how big a home is. </span><span data-word>It never tells you </span><span data-word>where the sun lands </span><span data-word>at seven in the morning, </span><span data-word>or how quiet the street is </span><span data-word>after dark. </span><span data-word>So we go and find out. </span></p>
+    <section class="bg-black py-[clamp(80px,11vw,150px)] text-white px-[clamp(20px,3.5vw,50px)]">
+      <div class="mx-auto max-w-wrap"><p data-manifesto class="ml-[clamp(0px,16.6%,240px)] max-w-[1080px] text-[clamp(32px,4.5vw,65px)] leading-[1.25] font-light tracking-[-0.5px] text-pretty"><span data-word>A floor plan tells you </span><span data-word>how big a home is. </span><span data-word>It never tells you </span><span data-word>where the sun lands </span><span data-word>at seven in the morning, </span><span data-word>or how quiet the street is </span><span data-word>after dark. </span><span data-word>So we go and find out. </span></p></div>
     </section>
 
     <section aria-label="Featured home" class="relative bg-black">
-      <div class="relative aspect-4/3 overflow-hidden desk:aspect-[2200/1160]">
-        <img data-parallax src="./images/living-room.jpg" alt="A living room with a low cream sofa and full-width glass looking over a pool to the sea" width="2200" height="1160" loading="lazy" class="absolute inset-0 size-full object-cover">
-        <button type="button" data-spot="Eighteen metres of glass face the water. Slide it back and the living room becomes the terrace." aria-pressed="true" aria-label="Sea view" class="group absolute left-[47%] top-[43%] flex h-11 items-center gap-2.5 text-white">
+      <div class="relative aspect-4/3 overflow-hidden lg:aspect-[2200/1160]">
+        <img data-parallax src="./images/living-room.jpg" alt="A living room with a low cream sofa and full-width glass looking over a pool to the sea" width="2200" height="1160" loading="lazy" class="absolute inset-0 size-full object-cover object-right">
+        <div class="absolute inset-y-0 right-0 aspect-[2200/1160] lg:inset-x-0 lg:aspect-auto">
+        <button type="button" data-spot="Eighteen metres of glass face the water. Slide it back and the living room becomes the terrace." aria-pressed="true" aria-label="Sea view" class="group absolute left-[47%] top-[43%] flex h-11 items-center gap-2.5 text-white max-lg:-mx-2.5 max-lg:w-11 max-lg:justify-center">
           <span class="size-3.5 rounded-full border-[5px] border-white bg-ink box-content group-aria-pressed:bg-accent"></span>
-          <span class="hidden rounded-[5px] bg-black/60 px-3.5 text-base leading-9 backdrop-blur-[20px] desk:block">Sea view</span>
+          <span class="hidden rounded-[5px] bg-black/60 px-3.5 text-base leading-9 backdrop-blur-[20px] lg:block">Sea view</span>
         </button>
-        <button type="button" data-spot="The seating sits low so nothing interrupts the horizon, even from the far side of the room." aria-pressed="false" aria-label="Living room" class="group absolute left-[73%] top-[60%] flex h-11 items-center gap-2.5 text-white">
+        <button type="button" data-spot="The seating sits low so nothing interrupts the horizon, even from the far side of the room." aria-pressed="false" aria-label="Living room" class="group absolute left-[73%] top-[60%] flex h-11 items-center gap-2.5 text-white max-lg:-mx-2.5 max-lg:w-11 max-lg:justify-center">
           <span class="size-3.5 rounded-full border-[5px] border-white bg-ink box-content group-aria-pressed:bg-accent"></span>
-          <span class="hidden rounded-[5px] bg-black/60 px-3.5 text-base leading-9 backdrop-blur-[20px] desk:block">Living room</span>
+          <span class="hidden rounded-[5px] bg-black/60 px-3.5 text-base leading-9 backdrop-blur-[20px] lg:block">Living room</span>
         </button>
-        <button type="button" data-spot="Walnut battens run floor to ceiling. They warm the late sun and take the echo out of the room." aria-pressed="false" aria-label="Walnut wall" class="group absolute right-[3.5%] top-[40%] flex-row-reverse flex h-11 items-center gap-2.5 text-white">
+        <button type="button" data-spot="Walnut battens run floor to ceiling. They warm the late sun and take the echo out of the room." aria-pressed="false" aria-label="Walnut wall" class="group absolute right-[3.5%] top-[40%] flex-row-reverse flex h-11 items-center gap-2.5 text-white max-lg:-mx-2.5 max-lg:w-11 max-lg:justify-center">
           <span class="size-3.5 rounded-full border-[5px] border-white bg-ink box-content group-aria-pressed:bg-accent"></span>
-          <span class="hidden rounded-[5px] bg-black/60 px-3.5 text-base leading-9 backdrop-blur-[20px] desk:block">Walnut wall</span>
+          <span class="hidden rounded-[5px] bg-black/60 px-3.5 text-base leading-9 backdrop-blur-[20px] lg:block">Walnut wall</span>
         </button>
+        </div>
       </div>
-      <div class="flex flex-col gap-5 bg-white p-[30px] desk:absolute desk:bottom-[50px] desk:left-[clamp(20px,3.5vw,50px)] desk:w-[430px]">
+      <div class="flex flex-col gap-5 bg-white p-[30px] lg:absolute lg:bottom-[50px] lg:left-[clamp(20px,3.5vw,50px)] lg:w-[430px]">
         <div class="flex flex-col gap-1">
           <h2 class="text-[38px] leading-[1.2] font-light tracking-[-0.4px]">Villa Sahil</h2>
           <p class="text-base text-muted">The Pearl · 5 beds · 612 m²</p>
@@ -79,11 +81,11 @@
       </div>
     </section>
 
-    <section id="how" class="bg-[#f5f5f5] py-[140px] px-[clamp(20px,3.5vw,50px)]">
-      <div class="mx-auto grid max-w-wrap grid-cols-[repeat(auto-fit,minmax(min(480px,100%),1fr))] gap-x-[27px] gap-y-[50px]">
+    <section id="how" class="bg-[#f5f5f5] py-[clamp(72px,10vw,140px)] px-[clamp(20px,3.5vw,50px)]">
+      <div class="mx-auto grid max-w-wrap grid-cols-1 lg:grid-cols-2 gap-x-[27px] gap-y-[50px]">
         <div class="flex flex-col gap-[50px]">
           <h2 data-reveal class="m-0 text-[clamp(44px,5.6vw,80px)] leading-[1.1] font-normal tracking-[-0.02em]">How It Works</h2>
-          <img src="./images/arches.jpg" alt="Arcade of white arches with walnut doors" width="880" height="1060" loading="lazy" class="h-80 min-h-80 w-full max-w-[560px] flex-[1_1_320px] object-cover object-[50%_70%]">
+          <img src="./images/arches.jpg" alt="Arcade of white arches with walnut doors" width="880" height="1060" loading="lazy" class="h-80 min-h-80 w-full flex-[1_1_320px] lg:max-w-[560px] object-cover object-[50%_70%]">
         </div>
         <ol class="flex flex-col">
         <li data-reveal class="grid grid-cols-[64px_minmax(0,1fr)] items-baseline border-t border-ink pt-[25px] pb-[50px] last:border-b">
@@ -111,14 +113,14 @@
       </div>
     </section>
 
-    <section id="latest" class="bg-white py-[140px] px-[clamp(20px,3.5vw,50px)]">
+    <section id="latest" class="bg-white py-[clamp(72px,10vw,140px)] px-[clamp(20px,3.5vw,50px)]">
       <div class="mx-auto flex max-w-wrap flex-col gap-[50px]">
         <div class="flex flex-wrap items-center justify-between gap-5">
           <h2 data-reveal class="m-0 text-[clamp(44px,5.6vw,80px)] leading-[1.1] font-normal tracking-[-0.02em]">Latest Homes</h2>
           <button type="button" data-clear="buy" hidden class="btn h-12 border border-ink px-[25px] tracking-[0.3px] hover:bg-ink hover:text-white">Show all homes</button>
         </div>
         <p data-empty="buy" hidden class="text-[32px] leading-[1.4] font-light">Nothing for sale matches that yet. Try another location, or fewer bedrooms.</p>
-        <div class="grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-x-[27px] gap-y-[50px]">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-[27px] gap-y-[50px]">
           <article data-home data-mode="buy" data-place="Al Wakrah" data-kind="Villa" data-beds="4" class="flex flex-col max-w-[640px]">
             <div class="relative aspect-[1/1.12] overflow-hidden bg-[#eeeeee]">
               <img src="./images/house-three-arches.jpg" alt="White courtyard house with three arches and a palm" width="880" height="1060" loading="lazy" draggable="false" class="absolute inset-0 size-full object-cover">
@@ -128,7 +130,7 @@
             </div>
             <div class="flex flex-col pt-5">
               <span class="text-base font-medium text-accent">Villa</span>
-              <h3 class="mt-1 mb-0.5 text-[28px] leading-[1.2] font-medium tracking-[-0.2px] text-black">House of Three Arches</h3>
+              <h3 class="mt-1 mb-0.5 text-[clamp(21px,2.2vw,28px)] leading-[1.2] font-medium tracking-[-0.2px] text-black">House of Three Arches</h3>
               <p class="mb-3 text-base text-muted">Al Wakrah · 4 beds · 438 m²</p>
               <span class="text-[22px]">QAR 6,900,000</span>
             </div>
@@ -142,7 +144,7 @@
             </div>
             <div class="flex flex-col pt-5">
               <span class="text-base font-medium text-accent">Apartment</span>
-              <h3 class="mt-1 mb-0.5 text-[28px] leading-[1.2] font-medium tracking-[-0.2px] text-black">Terrace Tower, Floor 9</h3>
+              <h3 class="mt-1 mb-0.5 text-[clamp(21px,2.2vw,28px)] leading-[1.2] font-medium tracking-[-0.2px] text-black">Terrace Tower, Floor 9</h3>
               <p class="mb-3 text-base text-muted">Lusail · 3 beds · 186 m²</p>
               <span class="text-[22px]">QAR 3,250,000</span>
             </div>
@@ -156,7 +158,7 @@
             </div>
             <div class="flex flex-col pt-5">
               <span class="text-base font-medium text-accent">Villa</span>
-              <h3 class="mt-1 mb-0.5 text-[28px] leading-[1.2] font-medium tracking-[-0.2px] text-black">Sand Pavilion</h3>
+              <h3 class="mt-1 mb-0.5 text-[clamp(21px,2.2vw,28px)] leading-[1.2] font-medium tracking-[-0.2px] text-black">Sand Pavilion</h3>
               <p class="mb-3 text-base text-muted">Al Khor · 3 beds · 294 m²</p>
               <span class="text-[22px]">QAR 5,400,000</span>
             </div>
@@ -165,7 +167,7 @@
       </div>
     </section>
 
-    <section id="rentals" aria-label="Rentals" class="overflow-clip bg-soft py-[140px]">
+    <section id="rentals" aria-label="Rentals" class="overflow-clip bg-soft py-[clamp(72px,10vw,140px)]">
       <div class="flex flex-col gap-[50px] px-[clamp(20px,3.5vw,50px)]">
         <div class="flex flex-wrap items-center justify-between gap-5">
           <h2 data-reveal class="m-0 text-[clamp(44px,5.6vw,80px)] leading-[1.1] font-normal tracking-[-0.02em]">Ready to Rent</h2>
@@ -186,7 +188,7 @@
             </div>
             <div class="flex flex-col p-5">
               <span class="text-base font-medium text-accent">Villa</span>
-              <h3 class="mt-1 mb-0.5 text-[28px] leading-[1.2] font-medium tracking-[-0.2px] text-black">Long Water Villa</h3>
+              <h3 class="mt-1 mb-0.5 text-[clamp(21px,2.2vw,28px)] leading-[1.2] font-medium tracking-[-0.2px] text-black">Long Water Villa</h3>
               <p class="mb-3 text-base text-muted">The Pearl · 5 beds · 540 m²</p>
               <span class="text-[22px]">QAR 38,000 a month</span>
             </div>
@@ -200,7 +202,7 @@
             </div>
             <div class="flex flex-col p-5">
               <span class="text-base font-medium text-accent">Apartment</span>
-              <h3 class="mt-1 mb-0.5 text-[28px] leading-[1.2] font-medium tracking-[-0.2px] text-black">Sunset Terrace</h3>
+              <h3 class="mt-1 mb-0.5 text-[clamp(21px,2.2vw,28px)] leading-[1.2] font-medium tracking-[-0.2px] text-black">Sunset Terrace</h3>
               <p class="mb-3 text-base text-muted">Lusail · 2 beds · 148 m²</p>
               <span class="text-[22px]">QAR 14,500 a month</span>
             </div>
@@ -214,7 +216,7 @@
             </div>
             <div class="flex flex-col p-5">
               <span class="text-base font-medium text-accent">Townhouse</span>
-              <h3 class="mt-1 mb-0.5 text-[28px] leading-[1.2] font-medium tracking-[-0.2px] text-black">Fig Lane Townhouse</h3>
+              <h3 class="mt-1 mb-0.5 text-[clamp(21px,2.2vw,28px)] leading-[1.2] font-medium tracking-[-0.2px] text-black">Fig Lane Townhouse</h3>
               <p class="mb-3 text-base text-muted">Msheireb · 3 beds · 232 m²</p>
               <span class="text-[22px]">QAR 17,000 a month</span>
             </div>
@@ -228,7 +230,7 @@
             </div>
             <div class="flex flex-col p-5">
               <span class="text-base font-medium text-accent">Apartment</span>
-              <h3 class="mt-1 mb-0.5 text-[28px] leading-[1.2] font-medium tracking-[-0.2px] text-black">Shoreline Residence</h3>
+              <h3 class="mt-1 mb-0.5 text-[clamp(21px,2.2vw,28px)] leading-[1.2] font-medium tracking-[-0.2px] text-black">Shoreline Residence</h3>
               <p class="mb-3 text-base text-muted">The Pearl · 3 beds · 205 m²</p>
               <span class="text-[22px]">QAR 21,000 a month</span>
             </div>
@@ -242,7 +244,7 @@
             </div>
             <div class="flex flex-col p-5">
               <span class="text-base font-medium text-accent">Villa</span>
-              <h3 class="mt-1 mb-0.5 text-[28px] leading-[1.2] font-medium tracking-[-0.2px] text-black">The Cloister</h3>
+              <h3 class="mt-1 mb-0.5 text-[clamp(21px,2.2vw,28px)] leading-[1.2] font-medium tracking-[-0.2px] text-black">The Cloister</h3>
               <p class="mb-3 text-base text-muted">Al Wakrah · 4 beds · 410 m²</p>
               <span class="text-[22px]">QAR 24,000 a month</span>
             </div>
@@ -251,8 +253,8 @@
       </div>
     </section>
 
-    <section id="questions" class="bg-white py-[140px] px-[clamp(20px,3.5vw,50px)]">
-      <div class="mx-auto grid max-w-wrap grid-cols-[repeat(auto-fit,minmax(min(480px,100%),1fr))] gap-x-[27px] gap-y-[50px]">
+    <section id="questions" class="bg-white py-[clamp(72px,10vw,140px)] px-[clamp(20px,3.5vw,50px)]">
+      <div class="mx-auto grid max-w-wrap grid-cols-1 lg:grid-cols-2 gap-x-[27px] gap-y-[50px]">
         <h2 data-reveal class="m-0 text-[clamp(44px,5.6vw,80px)] leading-[1.1] font-normal tracking-[-0.02em]">Good Questions</h2>
         <div class="border-b border-line">
         <div data-faq data-open class="group border-t border-line">
@@ -309,8 +311,8 @@
       </div>
     </section>
 
-    <section id="contact" class="bg-black py-[140px] text-white px-[clamp(20px,3.5vw,50px)]">
-      <div class="mx-auto grid max-w-wrap grid-cols-[repeat(auto-fit,minmax(min(480px,100%),1fr))] gap-x-[27px] gap-y-[50px]">
+    <section id="contact" class="bg-black py-[clamp(72px,10vw,140px)] text-white px-[clamp(20px,3.5vw,50px)]">
+      <div class="mx-auto grid max-w-wrap grid-cols-1 lg:grid-cols-2 gap-x-[27px] gap-y-[50px]">
         <div class="flex flex-col justify-between gap-[50px]">
           <h2 data-reveal class="text-[clamp(48px,7vw,100px)] leading-[1.08] font-light tracking-[-0.02em]">Still Looking?<br>Let’s Talk.</h2>
           <p class="max-w-[460px] font-serif text-[30px] leading-[1.3] font-light text-balance">Three lines are enough. A person will read them.</p>
