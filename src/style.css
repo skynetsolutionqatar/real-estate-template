@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --font-sans: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Taviraj", Georgia, serif;
+
+  --color-ink: #141414;
+  --color-muted: #6b6b6b;
+  --color-soft: #f2f2f2;
+  --color-line: #dedede;
+  --color-accent: #013ad6;
+  --color-focus: #3b82f6;
+
+  --container-wrap: 1467px;
+  --breakpoint-desk: 861px;
+  --ease-swift: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@layer base {
+  body {
+    background: #000;
+    color: var(--color-ink);
+    font-size: 18px;
+    line-height: 1.49;
+    -webkit-font-smoothing: antialiased;
+  }
+  a:hover { opacity: 0.72; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+}
+
+@utility btn {
+  transition: transform 0.1s ease-out, background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  &:hover { opacity: 1; }
+  &:active { transform: scale(0.97); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.01ms !important; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  [data-header] { background: #000; backdrop-filter: none; }
+}
