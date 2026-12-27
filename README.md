@@ -15,3 +15,5 @@ Static HTML, Tailwind CSS v4, GSAP and Lenis, built with Vite.
 
 Not wired yet: the contact form sends nothing, saved homes are forgotten on reload,
 and the social, Privacy and Terms links point to the top of the page.
+
+Pushing to `main` publishes the site to GitHub Pages (`.github/workflows/deploy.yml`).
